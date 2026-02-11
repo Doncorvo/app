@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Demo Clima JS</title>
+    <link rel="stylesheet" href="Styles.css">
+</head>
+<body>
+    <div class="weather-container">
+        <div class="glass-card">
+            <div class="search-box">
+                <input type="text" id="cityInput" placeholder="Ingresa una ciudad...">
+                <button id="searchBtn">Consultar</button>
+            </div>
+
+            <div id="weatherResult" class="weather-info" style="display: none;">
+                <h2 id="cityName">---</h2>
+                <div class="temp-display">
+                    <span id="temp" class="temp">0°C</span>
+                    <span id="condition" class="condition">☀️ Despejado</span>
+                </div>
+                <div class="details">
+                    <p>Humedad: <span id="humidity">0</span>%</p>
+                    <p>Viento: <span id="wind">0</span> km/h</p>
+                </div>
+            </div>
+            
+            <p id="placeholder" class="placeholder-text">Ingresa una ciudad para ver el clima.</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
